@@ -50,3 +50,7 @@ firewall-cmd --add-service=dhcp --permanent
 firewall-cmd --reload
 
 ````
+
+Finally on a workstation: 
+
+`ipconfig /release && ipconfig /renew`
